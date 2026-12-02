@@ -1,0 +1,11 @@
+name = input("enter your name: ")
+age = input("enter your age: ")
+language = input("enter your favorite language ")
+
+print("\n===============================")
+print("                MY PROFILE CARD")
+print("=================================")
+print(f"name:           {name}")
+print(f"age:             {age}")
+print(f"language:        {language}")
+print("=================================")
